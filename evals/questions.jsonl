@@ -1,0 +1,40 @@
+{"q": "learn from video clips by matching appearance with movement, without labels", "paper": "2106.09703", "kind": "described"}
+{"q": "keep the position information of disease findings when classifying radiographs", "paper": "2204.09676", "kind": "described"}
+{"q": "depth from one camera that is light enough for small robots", "paper": "2306.05682", "kind": "described"}
+{"q": "label image regions of classes that had no training examples", "paper": "2008.06893", "kind": "described"}
+{"q": "train a tracker directly on the score used to judge trackers", "paper": "1906.06618", "kind": "described"}
+{"q": "following several targets when the rate of false detections is not known", "paper": "1701.02273", "kind": "described"}
+{"q": "following athletes whose movement is irregular", "paper": "2306.13074", "kind": "described"}
+{"q": "describe road markings of any shape with a low-rank basis learned from data", "paper": "2203.15302", "kind": "described"}
+{"q": "stop action models from overfitting the background by cropping around the person", "paper": "1812.05770", "kind": "described"}
+{"q": "use hand-designed radiology features to help train with few annotated x-rays", "paper": "2104.04968", "kind": "described"}
+{"q": "optical correlator that recognises several things regardless of their size or angle", "paper": "2503.14034", "kind": "described"}
+{"q": "use single-image depth to help stereo matching on shiny or blank surfaces", "paper": "2507.11333", "kind": "described"}
+{"q": "learn from sound and pictures together by hiding parts of both", "paper": "2212.08071", "kind": "described"}
+{"q": "choose which images to annotate by how hard each area is, such as thin objects", "paper": "2010.08705", "kind": "described"}
+{"q": "repair bad-weather images and segment them at the same time", "paper": "1911.00679", "kind": "described"}
+{"q": "stop a model that learns without labels from forgetting when data arrives in sequence", "paper": "2112.04215", "kind": "described"}
+{"q": "explain a chest diagnosis by showing typical patterns of each disease", "paper": "2103.10663", "kind": "described"}
+{"q": "phone-friendly network that learns which connections between layers to remove", "paper": "1711.09224", "kind": "described"}
+{"q": "protect video classifiers from attacks by changing the order of frames", "paper": "2112.07921", "kind": "described"}
+{"q": "find animals or things that blend into their surroundings", "paper": "2205.10579", "kind": "described"}
+{"q": "predict where people in a city will travel", "paper": "1905.06576", "kind": "described"}
+{"q": "recover real-world scale when one moving camera estimates its own path", "paper": "2210.01723", "kind": "described"}
+{"q": "follow the object that a sentence describes, seen from several cameras", "paper": "2412.17807", "kind": "described"}
+{"q": "body position of someone sleeping under a blanket using heat images", "paper": "2110.03578", "kind": "described"}
+{"q": "notice when a driver leaves the lane in low-quality phone video", "paper": "1906.00093", "kind": "described"}
+{"q": "tell apart things that look the same by how they move, using a video generator", "paper": "2512.02339", "kind": "described"}
+{"q": "track targets that influence one another's movement", "paper": "2204.08655", "kind": "described"}
+{"q": "match the same person across cameras whose views do not overlap", "paper": "1502.03532", "kind": "described"}
+{"q": "LAM3D", "paper": "2408.01739", "kind": "named"}
+{"q": "HP-Net heatmap pooling", "paper": "2512.03837", "kind": "named"}
+{"q": "What is SLIP?", "paper": "2112.12750", "kind": "named"}
+{"q": "Deep Generic Segmentation DGS", "paper": "1909.11735", "kind": "named"}
+{"q": "How does TransFGU work?", "paper": "2112.01515", "kind": "named"}
+{"q": "ViDT detector", "paper": "2110.03921", "kind": "named"}
+{"q": "What does LeDNet do?", "paper": "2407.03931", "kind": "named"}
+{"q": "RONELDv2 improvements", "paper": "2202.13137", "kind": "named"}
+{"q": "SANSA shape-aware", "paper": "2605.28348", "kind": "named"}
+{"q": "MoCoViT", "paper": "2205.12635", "kind": "named"}
+{"q": "CondenseNet", "paper": "1711.09224", "kind": "named"}
+{"q": "What is XProtoNet?", "paper": "2103.10663", "kind": "named"}

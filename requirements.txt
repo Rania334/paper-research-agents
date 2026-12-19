@@ -1,0 +1,11 @@
+anthropic>=2.0
+fastapi>=0.110
+fastembed>=0.4
+httpx
+langgraph>=1.0
+numpy
+pydantic>=2.0
+pytest>=8
+qdrant-client>=1.12
+rank-bm25
+uvicorn
