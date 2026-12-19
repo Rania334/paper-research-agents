@@ -87,3 +87,7 @@ To repeat the comparison of the two designs, run `python -m evals.compare --mode
 Abstracts come from arXiv, which releases its metadata under CC0. `python -m scripts.fetch_papers` downloads them again. Thank you to arXiv for use of its open access interoperability.
 
 Code: MIT licence.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
