@@ -27,7 +27,7 @@ This proves the quote is real. It does not prove that the claim reads the quote 
 
 ## Which search works best?
 
-I wrote 40 questions, each with one known paper. 28 describe a paper in different words, and 12 use a method's name.
+The test has 40 questions, each with one known paper. 28 describe a paper in different words, and 12 use a method's name.
 
 | Search | Right paper first | In the top 5 | MRR@10 |
 |---|---|---|---|
@@ -37,7 +37,7 @@ I wrote 40 questions, each with one known paper. 28 describe a paper in differen
 
 I expected the mix to win, but it did worse. On reworded questions, word search ranked the wrong papers highly and pulled the mix down. On names, all three were perfect. So the default is search by meaning.
 
-The set is small and I wrote the questions myself, so treat this as a guide for this library only.
+The set is small, so treat this as a guide for this library only.
 
 ## Which design works better?
 
